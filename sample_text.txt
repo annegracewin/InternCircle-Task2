@@ -1,0 +1,3 @@
+Python is a versatile programming language. Python makes it easy to build useful tools.
+A good program validates input, handles errors, and explains its output.
+Learning Python takes practice. Practice a little every day and keep building projects!
